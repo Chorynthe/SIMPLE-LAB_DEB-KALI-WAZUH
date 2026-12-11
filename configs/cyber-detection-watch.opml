@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>Detection Engineering &amp; CTI Watch</title>
+  </head>
+  <body>
+    <outline text="1. DFIR &amp; Rapports d'Intrusion (TTPs)" title="1. DFIR &amp; Rapports d'Intrusion (TTPs)">
+      <outline type="rss" text="The DFIR Report" title="The DFIR Report" xmlUrl="https://thedfirreport.com/feed/" htmlUrl="https://thedfirreport.com"/>
+      <outline type="rss" text="Sekoia.io Blog (TDR)" title="Sekoia.io Blog (TDR)" xmlUrl="https://blog.sekoia.io/feed/" htmlUrl="https://blog.sekoia.io"/>
+      <outline type="rss" text="Red Canary Blog" title="Red Canary Blog" xmlUrl="https://redcanary.com/blog/feed/" htmlUrl="https://redcanary.com/blog"/>
+      <outline type="rss" text="Palo Alto Unit 42" title="Palo Alto Unit 42" xmlUrl="https://unit42.paloaltonetworks.com/feed/" htmlUrl="https://unit42.paloaltonetworks.com"/>
+      <outline type="rss" text="Google Cloud Threat Intelligence (Mandiant)" title="Google Cloud Threat Intelligence (Mandiant)" xmlUrl="https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/" htmlUrl="https://cloud.google.com/blog/topics/threat-intelligence"/>
+      <outline type="rss" text="CERT-FR (Avis &amp; Alertes)" title="CERT-FR (Avis &amp; Alertes)" xmlUrl="https://www.cert.ssi.gouv.fr/feed/" htmlUrl="https://www.cert.ssi.gouv.fr"/>
+    </outline>
+
+    <outline text="2. Dépôts de Règles &amp; Detection-as-Code" title="2. Dépôts de Règles &amp; Detection-as-Code">
+      <outline type="rss" text="SigmaHQ - Commits main" title="SigmaHQ - Commits main" xmlUrl="https://github.com/SigmaHQ/sigma/commits/master.atom" htmlUrl="https://github.com/SigmaHQ/sigma"/>
+      <outline type="rss" text="Elastic Detection Rules - Releases" title="Elastic Detection Rules - Releases" xmlUrl="https://github.com/elastic/detection-rules/releases.atom" htmlUrl="https://github.com/elastic/detection-rules"/>
+      <outline type="rss" text="Wazuh Ruleset - Commits" title="Wazuh Ruleset - Commits" xmlUrl="https://github.com/wazuh/wazuh-ruleset/commits/master.atom" htmlUrl="https://github.com/wazuh/wazuh-ruleset"/>
+      <outline type="rss" text="Detection Engineering Weekly" title="Detection Engineering Weekly" xmlUrl="https://www.detectionengineering.net/feed" htmlUrl="https://www.detectionengineering.net"/>
+    </outline>
+
+    <outline text="3. Recherche Offensive &amp; LOLBins" title="3. Recherche Offensive &amp; LOLBins">
+      <outline type="rss" text="GTFOBins - Commits" title="GTFOBins - Commits" xmlUrl="https://github.com/GTFOBins/GTFOBins.github.io/commits/master.atom" htmlUrl="https://gtfobins.github.io"/>
+      <outline type="rss" text="LOLBAS - Commits" title="LOLBAS - Commits" xmlUrl="https://github.com/LOLBAS-Project/LOLBAS/commits/master.atom" htmlUrl="https://lolbas-project.github.io"/>
+      <outline type="rss" text="SpecterOps Blog" title="SpecterOps Blog" xmlUrl="https://posts.specterops.io/feed" htmlUrl="https://posts.specterops.io"/>
+      <outline type="rss" text="Orange Cyberdefense SensePost" title="Orange Cyberdefense SensePost" xmlUrl="https://sensepost.com/rss.xml" htmlUrl="https://sensepost.com"/>
+    </outline>
+
+    <outline text="4. Vulnérabilités Exploitées (CTI)" title="4. Vulnérabilités Exploitées (CTI)">
+      <outline type="rss" text="CISA Known Exploited Vulnerabilities" title="CISA Known Exploited Vulnerabilities" xmlUrl="https://www.cisa.gov/cybersecurity-advisories/all.xml" htmlUrl="https://www.cisa.gov"/>
+      <outline type="rss" text="Wiz Research Blog" title="Wiz Research Blog" xmlUrl="https://www.wiz.io/api/feed/cloud-threat-landscape/rss.xml" htmlUrl="https://www.wiz.io/blog"/>
+    </outline>
+  </body>
+</opml>
