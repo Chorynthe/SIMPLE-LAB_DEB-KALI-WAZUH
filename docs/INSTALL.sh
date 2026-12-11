@@ -47,15 +47,17 @@ echo -e "\n${BLUE}[3/4] Deploying executable to ~/.local/bin...${NC}"
 INSTALL_DIR="$HOME/.local/bin"
 mkdir -p "$INSTALL_DIR"
 
-SCRIPT_SRC="$(dirname "$0")/bin/cyberlab"
+SCRIPT_DIR="$(dirname "$0")"
 
-# Look for binary in bin/ or current directory
-if [ -f "$SCRIPT_SRC" ]; then
-  cp "$SCRIPT_SRC" "$INSTALL_DIR/cyberlab"
-elif [ -f "$(dirname "$0")/cyberlab" ]; then
-  cp "$(dirname "$0")/cyberlab" "$INSTALL_DIR/cyberlab"
+# Look for binary in ../bin/, bin/, or current directory
+if [ -f "$SCRIPT_DIR/../bin/cyberlab" ]; then
+  cp "$SCRIPT_DIR/../bin/cyberlab" "$INSTALL_DIR/cyberlab"
+elif [ -f "$SCRIPT_DIR/bin/cyberlab" ]; then
+  cp "$SCRIPT_DIR/bin/cyberlab" "$INSTALL_DIR/cyberlab"
+elif [ -f "$SCRIPT_DIR/cyberlab" ]; then
+  cp "$SCRIPT_DIR/cyberlab" "$INSTALL_DIR/cyberlab"
 else
-  echo -e "${RED}[X] Error: Could not find 'cyberlab' binary in current directory.${NC}"
+  echo -e "${RED}[X] Error: Could not find 'cyberlab' binary in ../bin/, bin/, or current directory.${NC}"
   exit 1
 fi
 
